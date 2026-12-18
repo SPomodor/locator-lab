@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Locator Lab</title>
+    <link rel="stylesheet" href="popup.css">
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <header><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6M12 8v8m-4-4h8"/></svg><h1>Locator Lab</h1></header>
+    <main>
+      <button id="start" class="primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6M12 8v8m-4-4h8"/></svg> Выбрать элемент <kbd>Alt ⇧ L</kbd></button>
+      <div id="status" role="status" aria-live="polite" hidden></div>
+      <section class="settings" aria-label="Настройки поиска">
+        <label for="test-id">Test ID</label>
+        <div class="input-wrap"><input id="test-id" type="text" value="data-testid" spellcheck="false" maxlength="80" autocomplete="off"><span id="saved" aria-live="polite"></span></div>
+      </section>
+    </main>
+    <footer><button id="demo" class="demo">Демо</button><span>JS / TS</span></footer>
+  </body>
+</html>

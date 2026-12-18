@@ -1,0 +1,24 @@
+{
+  "name": "locator-lab",
+  "version": "1.0.0",
+  "description": "Local-first Playwright selector inspector for Opera and Firefox",
+  "scripts": {
+    "test": "npm run build && node --test tests/*.spec.js",
+    "build": "node scripts/build.mjs",
+    "demo": "node scripts/serve.mjs",
+    "check": "node --check src/content.js && node --check src/background.js && node --check src/engine.js",
+    "test:firefox": "npm run build && node scripts/test-firefox.mjs"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dom-accessibility-api": "^0.7.1"
+  },
+  "devDependencies": {
+    "@playwright/cli": "^0.1.24",
+    "esbuild": "^0.28.2",
+    "playwright": "1.57.0",
+    "selenium-webdriver": "^4.51.0"
+  },
+  "private": true
+}
